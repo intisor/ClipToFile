@@ -1,4 +1,14 @@
-# 📎 ClipToFile — Copy to File Worker for Gemini Web & AI Agents
+<p align="center">
+  <img src="./assets/hero-banner.svg" alt="ClipToFile — Windows Clipboard to File Attachment Worker" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-Windows-09090b?style=flat-square&labelColor=09090b&color=27272a" alt="Windows" />
+  <img src="https://img.shields.io/badge/Stack-C%23%20%7C%20PowerShell%20%7C%20Node-09090b?style=flat-square&labelColor=09090b&color=22c55e" alt="Stack" />
+  <a href="https://intitech.dev/"><img src="https://img.shields.io/badge/Built%20by-INTITECH-09090b?style=flat-square&labelColor=09090b&color=27272a" alt="INTITECH" /></a>
+</p>
+
+# ClipToFile — Copy to File Worker for Gemini Web &amp; AI Agents
 
 A lightweight worker and utility designed for one specific job: **Copy anything on your PC and paste it directly as an attached file into Gemini Web, ChatGPT, Claude, or any AI web interface**.
 
