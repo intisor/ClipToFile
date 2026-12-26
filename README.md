@@ -44,3 +44,8 @@ If you don't want a background process running:
 2. Click **"Paste from Clipboard"**.
 3. Grab the **Draggable File Chip** and drag it directly onto your Gemini Web tab or window.
 4. Also includes a **Gemini 1-Click Bookmarklet** you can drag to your bookmarks bar.
+
+
+---
+
+Built by [INTITECH](https://intitech.dev/) · [github.com/intisor](https://github.com/intisor)
